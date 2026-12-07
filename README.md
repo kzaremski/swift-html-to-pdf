@@ -1,3 +1,15 @@
+> [!NOTE]
+> **This is an archived, read-only copy of `coenttb/swift-html-to-pdf`.**
+>
+> The original repository is no longer publicly available. In January 2026 it was transferred to `swift-compositions/swift-pdf`, and in December 2026 that repository was made private when the author moved their packages to [rule-codes](https://github.com/rule-codes). The successor, [rule-codes/pdf](https://github.com/rule-codes/pdf), is a redesign with a different API, licensed under AGPL-3.0.
+>
+> This copy was restored from a local Swift Package Manager cache so that existing projects pinned to this package keep resolving. It is kept as a dependency of [Apple Notes Exporter](https://github.com/kzaremski/apple-notes-exporter). The code, history and tags are unchanged, except:
+>
+> - Tag `0.4.0` points at `445d920`, the commit SwiftPM recorded for 0.4.0 before upstream rewrote its history. The rewritten commit, `2bcb905`, has an identical tree.
+> - Branch `release/0.4` points at the same commit.
+>
+> The code is licensed under Apache 2.0 (see [LICENCE](LICENCE)), copyright Coen ten Thije Boonkkamp. No changes will be accepted here. The CI badge below refers to the original repository.
+
 # swift-html-to-pdf
 
 [![CI](https://github.com/coenttb/swift-html-to-pdf/workflows/CI/badge.svg)](https://github.com/coenttb/swift-html-to-pdf/actions/workflows/ci.yml)
