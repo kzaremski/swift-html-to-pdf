@@ -8,7 +8,7 @@
 > - Tag `0.4.0` points at `445d920`, the commit SwiftPM recorded for 0.4.0 before upstream rewrote its history. The rewritten commit, `2bcb905`, has an identical tree.
 > - Branch `release/0.4` points at the same commit.
 >
-> The code is licensed under Apache 2.0 (see [LICENCE](LICENCE)), copyright Coen ten Thije Boonkkamp. No changes will be accepted here. The CI badge below refers to the original repository.
+> The code is licensed under Apache 2.0 (see [LICENSE](LICENSE); `LICENCE` in tags before the rename), copyright Coen ten Thije Boonkkamp. No changes will be accepted here. The CI badge below refers to the original repository.
 
 # swift-html-to-pdf
 
